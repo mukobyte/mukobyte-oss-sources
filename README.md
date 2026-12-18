@@ -55,7 +55,7 @@ interface-compatible build can be used in their place.
 
 | App version | Libraries |
 |---|---|
-| Gallery by Mukobyte 1.0.0 (build 59) | this tree |
-| Video Player by Mukobyte 1.0.0 (build 66) | this tree |
+| Gallery by Mukobyte 1.0.0 (build 60) | this tree |
+| Video Player by Mukobyte 1.0.0 (build 67) | this tree |
 
 Contact: mukobyte@proton.me
